@@ -1,4 +1,4 @@
-# studyAI_symposium# StudyAI – AI-Powered Learning Assistant
+StudyAI – AI-Powered Learning Assistant
 
 **StudyAI** là ứng dụng web hỗ trợ học tập, giúp người dùng ôn tập và củng cố kiến thức thông qua hai chức năng chính: **tóm tắt tài liệu bằng AI** và **tạo câu hỏi trắc nghiệm tự động** từ nội dung tài liệu được cung cấp.
 
